@@ -1,5 +1,5 @@
 # 💫 About Me:
-🇫🇷 Hello world! Je m'appelle Evaëlle, et je suis étudiante en deuxième année de bachelor en developpement web et innovation. Je suis passionnée de code, cybersécurité et enjeux internationaux. Je m'interesse aux enjeux de souveraineté numérique!<br>🇬🇧 Hello world! My name is Evaëlle, and I am a second-year bachelor’s student in web development and innovation. I am passionate about code, cybersecurity, and international issues. I am interested in digital sovereignty issues!
+🇫🇷 Hello world! Je m'appelle Evaëlle, et je suis étudiante en deuxième année de bachelor en developpement web et innovation. Je suis passionnée de code, cybersécurité et enjeux internationaux. Je m'interesse aux enjeux de souveraineté numérique!<br><br>🇬🇧 Hello world! My name is Evaëlle, and I am a second-year bachelor’s student in web development and innovation. I am passionate about code, cybersecurity, and international issues. I am interested in digital sovereignty issues!
 
 
 ## 🌐 Socials:
